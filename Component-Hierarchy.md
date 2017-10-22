@@ -1,8 +1,8 @@
 
 #### MainPage
-* Navbar + container
+* Navbar
 * FrontPage + container
-* Footer + container
+* Footer
 
 #### Session
 * Navbar + container

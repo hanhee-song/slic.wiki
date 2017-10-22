@@ -46,4 +46,8 @@ Slic is a Slack clone that allows users to create channels, DMs, and group chats
 
 * Reply to messages
 
+* Channel Sidebar
+
+* Edit Channel
+
 * User Search

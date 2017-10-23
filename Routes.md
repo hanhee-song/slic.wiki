@@ -8,7 +8,7 @@
 ### ```users```
 * ```GET /api/users``` - returns user information
 * ```POST /api/users``` - sign up
-* ```PATCH /api/users/user_id``` - update user
+* ```PATCH /api/users/:user_id``` - update user
 * ```DELETE /api/users/:user_id``` - delete user
 
 ### ```session```

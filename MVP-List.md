@@ -8,13 +8,19 @@ Slic is a Slack clone that allows users to create channels, DMs, and group chats
 
 #### 3. Hosting on Heroku
 
-#### 4. Live Chat
-
-* Messages are sent and received live via websockets
-
-#### 5. Channels
+#### 4. Channels
 
 * Users can create, join, and leave channels.
+
+* Adequate styling
+
+* Smooth, bug-free navigation
+
+* Adequate and appropriate seeds to demonstrate the feature
+
+#### 5. Live Chat
+
+* Messages are sent and received live via websockets
 
 * Adequate styling
 

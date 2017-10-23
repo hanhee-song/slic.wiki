@@ -1,44 +1,69 @@
 
 #### MainPage
 * Navbar
-* FrontPage + container
+  * SessionButtonsContainer + SessionButtons
+    * State: session* FrontPage
+  * EmailFormContainer + EmailForm
+    * State: session - email
 * Footer
 
 #### Session
-* Navbar + container
-* SessionForm + container
-* Footer + container
+* Navbar
+  * SessionButtonsContainer + SessionButtons
+    * State: session
+* SessionFormContainer + SessionForm
+  * Route: /#/get-started and /#/sign
+  * State: errors.session
+* Footer
 
 #### Workspace
-* Sidebar + container
-  * CurrentUserShow + container
-    * UserForm + container
-  * ChannelIndex + container
+* SidebarContainer
+  * CurrentUserContainer + CurrentUser
+    * State: session - currentUser
+  * ChannelIndexContainer + ChannelIndex
+    * State: channels
     * ChannelIndexItem
-* Header + container
-* MessagesIndex + container
-  * MessageIndexItem
+      * State: channels[:id]
+* Header
+  * ```extra features TBD```
+* MessageIndex
+
+#### MessageIndex
+MessageIndexContainer + MessageIndex
+  * State: channel - messages
+    * MessageIndexItem
+      * State: messages[:id]
   * MessageForm
+    * State: errors.messageForm
+
+#### User Dropdown
+* CurrentUserShowContainer + CurrentUserShow
+  * State: session - currentUser
+  * ```Fancy User Update TBD```
 
 #### Channel Sidebar
-* ChannelShow + container
-  * ChannelInfo
+* ChannelSidebar
+  * ChannelShowContainer + ChannelShow
+    * State: channels
   * UserIndex
-    * UserIndexItem
+
+### UserIndex
+* UserIndexContainer + UserIndex
+  * State: users
+  * UserIndexItem
+    * State: users[:id]
 
 #### Channel New
-* ChannelForm + container
-  * UserSearch
+* ChannelFormContainer + ChannelForm
+  * State: errors.channelForm
+  * ```Extra: UserSearchContainer + UserSearch```
   * UserIndex
-    * UserIndexItem
 
 #### DM New
-* DMForm + container
-  * UserIndex
-  * UserSearch
+* DMFormContainer + DMForm
+  * ```Extra: UserSearch```
   * UserIndex
 
 #### Message Thread
 * MessageThread + container
   * MessageIndex
-  * MessageForm

@@ -9,7 +9,8 @@ Welcome to the slic wiki!
 
 # Project Timeline:
 
-```* Tue, Oct 24: User CRUD
+```
+* Tue, Oct 24: User CRUD
 * Wed, Oct 25: User CRUD
 * Thu, Oct 26: Channels
 * Fri, Oct 27: Channels
@@ -19,4 +20,5 @@ Welcome to the slic wiki!
 * Tue, Oct 31: DMs
 * Wed, Nov 1: Multi-person DM
 * Thu, Nov 2: Catchup & Extras
-* Fri, Nov 3: Final Touches```
+* Fri, Nov 3: Final Touches
+```

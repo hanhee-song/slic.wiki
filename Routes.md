@@ -20,7 +20,8 @@
 * ```GET /api/channel/:channel_id``` - returns channel
 * ```PATCH /api/channel/:channel_id``` - update channel
 * ```DELETE /api/channel/:channel_id``` - delete channel
-* 
+* ```GET /api/channel/:channel_id/details``` - channel show
+
 ### ```Channel Users```
 * ```GET /api/channel/:channel_id/users``` - return all users of channel
 * ```POST /api/channel/:channel_id/users/:user_id``` - subscribe user to channel

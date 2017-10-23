@@ -68,7 +68,6 @@
     session: ['Invalid credentials'],
     messageForm: ["Message can't be blank"],
     channelForm: ["Name can't be blank"],
-    channelSubscriptions: ["User is already in channel"]
   }
   
   session: {

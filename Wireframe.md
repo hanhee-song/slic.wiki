@@ -8,7 +8,7 @@
 
 #### Workspace
 
-![Workspace](https://github.com/hanhee-song/slic/blob/master/docs/Screen%20Shot%202017-10-22%20at%2017.55.52.png?raw=true)
+![Workspace](https://github.com/hanhee-song/slic/blob/master/docs/Screen%20Shot%202017-10-22%20at%2020.19.51.png)
 
 #### Channel New
 

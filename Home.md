@@ -18,7 +18,7 @@ Welcome to the slic wiki!
 * Sun, Oct 29: Live Chat
 * Mon, Oct 30: Catchup & Extras
 * Tue, Oct 31: DMs
-* Wed, Nov 1: Multi-person DM
-* Thu, Nov 2: Catchup & Extras
-* Fri, Nov 3: Final Touches
+* Wed, Nov  1: Multi-person DM
+* Thu, Nov  2: Catchup & Extras
+* Fri, Nov  3: Final Touches
 ```

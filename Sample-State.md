@@ -76,7 +76,8 @@
       id: 1,
       username: 'asdf',
       img_url: 'asdfasdf'
-    }
+    },
+    email: "example@email.com"
   }
 }
 ```

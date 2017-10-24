@@ -16,15 +16,15 @@
 * ```DELETE /api/sessions``` - log out
 
 ### ```Channels```
-* ```POST /api/channel``` - create channel
-* ```GET /api/channel/:channel_id``` - returns channel
-* ```PATCH /api/channel/:channel_id``` - update channel
-* ```DELETE /api/channel/:channel_id``` - delete channel
+* ```POST /api/channels``` - create channel
+* ```GET /api/channels/:channel_id``` - returns channel
+* ```PATCH /api/channels/:channel_id``` - update channel
+* ```DELETE /api/channels/:channel_id``` - delete channel
 
 ### ```Channel Users```
-* ```GET /api/channel/:channel_id/users``` - return all users of channel
-* ```POST /api/channel/:channel_id/users/:user_id``` - subscribe user to channel
-* ```DELETE /api/channel/:channel_id/users/:user_id``` - remove user from channel (not sure about this)
+* ```GET /api/channels/:channel_id/users``` - return all users of channel
+* ```POST /api/channels/:channel_id/users/:user_id``` - subscribe user to channel
+* ```DELETE /api/channels/:channel_id/users/:user_id``` - remove user from channel (not sure about this)
 
 ### ```Messages```
 * ```POST /api/messages``` - create message

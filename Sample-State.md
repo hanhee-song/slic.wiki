@@ -58,7 +58,7 @@
   },
   
   ui: {
-    dropdown: [],
+    dropdown: null, // or the dropdown itself
     loading: true,
     currentChannel: 1,
     modal: true,

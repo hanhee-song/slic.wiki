@@ -7,7 +7,6 @@
 * ```img_url```: string, not null
 * ```password_digest```: string, not null
 * ```session_token```: string, not null, indexed, unique
-* ```visible_channels```: string (serialized array)
 * ```created_at```: datetime, not null
 * ```updated_at```: datetime, not null
 
@@ -39,6 +38,7 @@
 * ```user_id```: integer, not null, indexed, foreign_key
 * ```channel_id```: integer, not null, indexed, foreign_key
 * ```[user_id, channel_id]```: indexed, unique
+* ```visible```: boolean, not null, default: true
 * ```created_at```: datetime, not null
 * ```updated_at```: datetime, not null
 

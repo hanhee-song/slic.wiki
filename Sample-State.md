@@ -60,7 +60,6 @@
   ui: {
     dropdown: null, // or the dropdown itself
     loading: true,
-    currentChannel: 1,
     modal: true,
   }
   
@@ -76,7 +75,8 @@
       username: 'asdf',
       img_url: 'asdfasdf'
     },
-    email: "example@email.com"
+    currentChannel: 1,
+    email: "example@email.com",
   }
 }
 ```

@@ -61,6 +61,7 @@
     dropdown: null, // or the dropdown itself
     loading: true,
     modal: true,
+    currentChannel: 1,
   }
   
   errors: {
@@ -75,7 +76,6 @@
       username: 'asdf',
       img_url: 'asdfasdf'
     },
-    currentChannel: 1,
     email: "example@email.com",
   }
 }

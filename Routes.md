@@ -23,8 +23,8 @@
 
 ### ```Channel Users```
 * ```GET /api/channels/:channel_id/users``` - return all users of channel
-* ```POST /api/channels/:channel_id/users/:user_id``` - subscribe user to channel
-* ```DELETE /api/channels/:channel_id/users/:user_id``` - remove user from channel (not sure about this)
+* ```PATCH /api/channels/:channel_id``` - subscribe user to channel
+* ```PATCH /api/channels/:channel_id``` - remove user from channel (not sure about this)
 
 ### ```Messages```
 * ```POST /api/messages``` - create message

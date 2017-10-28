@@ -14,7 +14,6 @@ Welcome to the slic wiki!
 * Wed, Oct 25: User CRUD
 * Thu, Oct 26: Channels
 * Fri, Oct 27: Channels
-* In between : User Index
 * Sat, Oct 28: Live Chat
 * Sun, Oct 29: Live Chat
 * Mon, Oct 30: Catchup & Extras
